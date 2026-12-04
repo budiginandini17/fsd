@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Dynamic content </title>
+    <div id="con">Content </div>
+    <script>
+        const d={
+            "name":"nandy",
+            "course":"AI"       
+        }
+        const s={
+            "name":"nandies",
+            "course":"AI"  
+        }
+        document.getElementById("con").innerHTML=
+        "<p> Name :"+d.name+"</p>"+
+            "<p> course :"+d.course+"</p>";
+        document.getElementById("con").innerHTML=
+        "<p> Name :"+s.name+"</p>"+
+            "<p> course :"+s.course+"</p>";
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
